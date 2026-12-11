@@ -21,7 +21,7 @@ Imágenes (solo píxeles) → K-Means → Clusters → Comparar con los dígitos
 |---|---|
 | `Project4_MeryulisZambrano.ipynb` | Notebook principal (inglés): código, resultados, gráficos y respuestas |
 | `Project4_MeryulisZambrano_ES.ipynb` | Versión en español del notebook |
-| `Project4_MeryulisZambrano.pdf` | Informe que resume la metodología, los resultados, las visualizaciones y las conclusiones |
+| `Project4_MeryulisZambrano.pdf` | Informe que resume la metodología, los resultados, las visualizaciones y las conclusiones en inglés y español|
 | `README.md` / `README_ES.md` | Este archivo (inglés y español) |
 
 ## Datos
