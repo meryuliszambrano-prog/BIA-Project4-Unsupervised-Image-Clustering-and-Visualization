@@ -21,7 +21,7 @@ Images (pixels only) → K-Means → Clusters → Compare with actual digits →
 |---|---|
 | `Project4_MeryulisZambrano.ipynb` | Main notebook (English): code, outputs, charts and answers |
 | `Project4_MeryulisZambrano_ES.ipynb` | Spanish version of the notebook |
-| `Project4_MeryulisZambrano.pdf` | The completed notebook exported as PDF |
+| `Project4_MeryulisZambrano.pdf` | Report summarizing the methodology, results, visualizations and conclusions |
 | `README.md` / `README_ES.md` | This file (English and Spanish) |
 
 ## Data
@@ -61,12 +61,12 @@ Images (pixels only) → K-Means → Clusters → Compare with actual digits →
 
 ## Key Findings
 
-<!-- Complete after running the notebook -->
-- *Chosen K and the shape of the elbow curve*
-- *Clusters that clearly match one digit, and their purity*
-- *Digits that K-Means confused (for example, 4 and 9, or 3, 5 and 8)*
-- *Overall purity on the training sample and on new images*
-- *What PCA and t-SNE show*
+- **K = 10:** the elbow curve decreases smoothly, but the gain shrinks after K = 10 (−42,185 inertia from K = 5 to 10, only −24,818 from 10 to 15). Silhouette scores are very low for every K (0.05–0.09), so the groups overlap a lot.
+- **Clear clusters:** five clusters are dominated by one digit: zeros (89% and 82%), twos (88%), sixes (84%) and ones (71%).
+- **Writing styles:** K-Means split the **0** (slanted vs. round) and the **1** (straight vs. slanted) into two clusters each.
+- **Confused digits:** **4, 7 and 9** were mixed in two clusters (one is 34% nines and 34% fours), and **3, 5 and 8** in two others. The **4 and 5 have no cluster of their own**.
+- **Overall purity:** **59.1%** of the images belong to the main digit of their cluster, and **58.2%** on 5,000 new images, so the clusters generalize well.
+- **Visualization:** PCA keeps only **16.9%** of the information and shows strong overlap; **t-SNE** separates the clusters into clear islands.
 
 ## Limitations
 - K-Means compares images **pixel by pixel**, so it does not recognize shapes: the same digit written with a different slant or position can look very different to it.
