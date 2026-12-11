@@ -21,7 +21,7 @@ Images (pixels only) → K-Means → Clusters → Compare with actual digits →
 |---|---|
 | `Project4_MeryulisZambrano.ipynb` | Main notebook (English): code, outputs, charts and answers |
 | `Project4_MeryulisZambrano_ES.ipynb` | Spanish version of the notebook |
-| `Project4_MeryulisZambrano.pdf` | Report summarizing the methodology, results, visualizations and conclusions |
+| `Project4_MeryulisZambrano.pdf` | Report summarizing the methodology, results, visualizations, and conclusions in English and Spanish |
 | `README.md` / `README_ES.md` | This file (English and Spanish) |
 
 ## Data
