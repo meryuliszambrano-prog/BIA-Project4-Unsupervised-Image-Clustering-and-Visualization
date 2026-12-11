@@ -21,7 +21,7 @@ Imágenes (solo píxeles) → K-Means → Clusters → Comparar con los dígitos
 |---|---|
 | `Project4_MeryulisZambrano.ipynb` | Notebook principal (inglés): código, resultados, gráficos y respuestas |
 | `Project4_MeryulisZambrano_ES.ipynb` | Versión en español del notebook |
-| `Project4_MeryulisZambrano.pdf` | El notebook completo exportado como PDF |
+| `Project4_MeryulisZambrano.pdf` | Informe que resume la metodología, los resultados, las visualizaciones y las conclusiones |
 | `README.md` / `README_ES.md` | Este archivo (inglés y español) |
 
 ## Datos
@@ -61,12 +61,12 @@ Imágenes (solo píxeles) → K-Means → Clusters → Comparar con los dígitos
 
 ## Hallazgos principales
 
-<!-- Completar después de ejecutar el notebook -->
-- *K elegido y forma de la curva del codo*
-- *Clusters que corresponden claramente a un dígito, y su pureza*
-- *Dígitos que K-Means confundió (por ejemplo, 4 y 9, o 3, 5 y 8)*
-- *Pureza total en la muestra de entrenamiento y en las imágenes nuevas*
-- *Lo que muestran PCA y t-SNE*
+- **K = 10:** la curva del codo baja de forma suave, pero la mejora se reduce después de K = 10 (−42,185 de inercia de K = 5 a 10, solo −24,818 de 10 a 15). Los coeficientes de silueta son muy bajos para todos los K (0.05–0.09), así que los grupos se superponen mucho.
+- **Clusters claros:** cinco clusters están dominados por un dígito: ceros (89% y 82%), doses (88%), seises (84%) y unos (71%).
+- **Estilos de escritura:** K-Means dividió el **0** (inclinado vs. redondo) y el **1** (recto vs. inclinado) en dos clusters cada uno.
+- **Dígitos confundidos:** **4, 7 y 9** se mezclaron en dos clusters (uno es 34% nueves y 34% cuatros), y **3, 5 y 8** en otros dos. El **4 y el 5 no tienen cluster propio**.
+- **Pureza total:** el **59.1%** de las imágenes pertenece al dígito principal de su cluster, y el **58.2%** con 5,000 imágenes nuevas, así que los clusters generalizan bien.
+- **Visualización:** PCA conserva solo el **16.9%** de la información y muestra mucha superposición; **t-SNE** separa los clusters en islas claras.
 
 ## Limitaciones
 - K-Means compara las imágenes **píxel por píxel**, así que no reconoce formas: el mismo dígito escrito con otra inclinación o en otra posición le puede parecer muy distinto.
